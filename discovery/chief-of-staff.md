@@ -1,0 +1,43 @@
+# Chief of Staff Positions
+
+- **maintouch** - Full-stack organic marketing for B2B - maintouch.com
+- **Roundtable** - Proof of Human - online human verification - roundtable.ai
+- **Charge Robotics** - Robots that build solar farms - chargerobotics.com
+- **SnapMagic** - AI copilot for electronics design - snapmagic.com
+- **Posh** - Making sustainable batteries - poshenergy.com
+- **Craniometrix** - We're building the one-stop-shop care platform for Alzheimer's disease - craniometrix.com
+- **Shadeform** - The GPU Cloud Marketplace - shadeform.ai
+- **Roame** - Flight search engine using credit card points and miles - roame.travel
+- **Sphere** - AI-powered sales tax, VAT and GST compliance - getsphere.com
+- **Olympian Motors** - Manufacturing modular electric vehicles with style - olympianmotors.com
+- **Landed** - Generative AI for frontline worker hiring - gotlanded.com
+- **Firecrawl** - The easiest way to extract AI ready data from the web - firecrawl.dev
+- **Bloom** - Build and share mobile apps in seconds - bloom.diy
+- **Ember** - AI RCM for claim denials reduction - embercopilot.ai
+- **Toma** - AI Workforce for Automotive - toma.com
+- **Pulse** - Production-grade unstructured document extraction - runpulse.com
+- **Nira Energy** - Software to find the best sites for renewables on the electrical grid - niraenergy.com
+- **Clinikally** - India's Telemedicine Platform & Online Pharmacy for Dermatology Care - clinikally.com
+- **Confido** - AI-enabled financial automation and intelligence for CPG Brands - confidotech.com
+- **Extend** - The Modern Document Processing Cloud - extend.ai
+- **Stable** - A virtual address + mailbox for business - usestable.com
+- **Complete** - The complete way to do compensation - complete.so
+- **Retell AI** - Supercharge Your Contact Center Operations with AI Phone Agents - retellai.com
+- **kapa.ai** - Create enterprise-grade AI assistants from your content - kapa.ai
+- **Lago** - Open Source Metering and Usage Based Billing - getlago.com
+- **Agentnoon** - Org design and workforce planning platform to drive org transformation - agentnoon.com
+- **Oneleet** - YC's most popular security compliance platform (SOC 2, ISO 27001, HIPAA, GDPR) - oneleet.com
+- **Corgi** - Corgi is building an AI insurance company - corgi.insure
+- **Shuttle** - Build Backends. Fast. - shuttle.rs
+- **Fella & Delilah** - Fella & Delilah is the direct-to-patient clinic for busy families to get to a healthier weight - fellahealth.com
+- **Hadrius** - Automating Securities Compliance - hadrius.com
+- **Brainbase Labs** - Applied AI research lab enabling the global AI workforce - brainbaselabs.com
+- **Informed K12** - Workflow software to help districts keep up with the pace of change needed to run their day to day operations - informedk12.com
+- **CoLoop** - AI Copilot for insights & strategy - coloop.ai
+- **JetPack Aviation** - Flying motorcycles - jetpackaviation.com
+- **Flock Safety** - The first public safety operating system that eliminates crime - flocksafety.com
+- **Wyndly** - Life's better without allergies - wyndly.com
+- **HelpNow** - India's most reliable Ambulance service. (uber for ambulances) - gethelpnow.in
+- **Homebase** - Personalized rent-to-own real estate financing using technology in SEA - gethomebase.com
+- **Solve Intelligence** - AI patent drafting, prosecution, harvesting and more for legal teams - solveintelligence.com
+- **EquipmentShare** - Cloud solutions for the construction industry - equipmentshare.com

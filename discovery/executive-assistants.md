@@ -1,0 +1,60 @@
+# Executive Assistant Positions
+
+- **Shuttle** - Build Backends. Fast. - shuttle.rs
+- **Reframe (Glucobit)** - App to help people quit or cut back on alcohol use - joinreframeapp.com
+- **doola** - Business-in-a-Box™ for LLCs - doola.com
+- **Rescale** - High Performance Computing Built for the Cloud - rescale.com
+- **Reditus Space** - Reusable Satellites for zero-g manufacturing - reditus.space
+- **Eight Sleep** - The sleep fitness company - eightsleep.com
+- **Measured** - Telemedicine platform for chronic conditions like obesity - trymeasured.com
+- **Nira Energy** - Software to find the best sites for renewables on the electrical grid - niraenergy.com
+- **Giga** - AI customer service agent for B2C Companies - gigaml.com
+- **Taktile** - Empowering decision makers to make smarter and safer decisions at scale - taktile.com
+- **Drillbit** - Automating Office Work for Residential Contractors - drillbit.com
+- **TaxGPT** - AI tax assistant for professionals and businesses - taxgpt.com
+- **Onyx** - Open Source AI Assistant and Enterprise Search - onyx.app
+- **kapa.ai** - Create enterprise-grade AI assistants from your content - kapa.ai
+- **Leena AI** - Virtual assistant that answers employee's questions - leena.ai
+- **Fathom** - Never take notes again with the #1 AI Meeting Assistant - fathom.video
+- **VetRec** - AI Scribe for veterinarians. Saving time and improving patient care - vetrec.io
+- **Stepful** - Online Training for Healthcare Jobs - stepful.com
+- **CozmoX AI** - We help you build AI Employee who can speak, think and do - cozmox.ai
+- **StackAI** - AI Agents for the Enterprise - stack.ai
+- **Tavus** - Building the human layer of AI - tavus.io
+- **Cityfurnish** - Cityfurnish - Commitment-free furniture rentals for a better you - cityfurnish.com
+- **Forage** - Payments infrastructure for government benefits - joinforage.com
+- **PermitFlow** - TurboTax for Construction Permitting - permitflow.com
+- **Pulse** - Production-grade unstructured document extraction - runpulse.com
+- **Rippling** - One place to run all your HR, IT, and Finance. Globally - rippling.com
+- **Scale AI** - Data-centric infrastructure to accelerate the development of AI - scale.com
+- **Riot** - Cybersecurity awareness for fast growing companies - tryriot.com
+- **Solo** - We help people resolve debt - solosuit.com
+- **Argon AI, Inc.** - AI for Pharma Intelligence - argon-ai.com
+- **Glimpse** - Glimpse offers AI services for retail brands starting with deductions - tryglimpse.com
+- **CoLoop** - AI Copilot for insights & strategy - coloop.ai
+- **Heimdal** - Affordable and verified direct air carbon capture and storage - heimdalccu.com
+- **Firstbase.io** - The all-in-one startup operating system - firstbase.io
+- **Magic** - Extremely talented assistants for busy people - getmagic.com
+- **Bot MD** - AI Clinical Assistant for Doctors - botmd.io
+- **Martin** - AI Personal Assistant like Jarvis - trymartin.com
+- **Mentum** - AI-Powered Assistant for Procurement and Strategic Sourcing - getmentum.com
+- **Pincites** - Close deals faster with AI for contract negotiation - pincites.com
+- **Legora (formerly Leya)** - The AI workspace for lawyers - legora.com
+- **Scispot** - The Best Data Infrastructure for Biotechs - scispot.io
+- **Scope AR** - User Guided Augmented Reality (AR) Solutions - scopear.com
+- **VibeGrade** - Cursor for Teachers - vibegrade.com
+- **Synth** - We build Research Engineering Agents - usesynth.ai
+- **PicnicHealth** - Empowering Patients for Deep Real World Data - picnichealth.com
+- **Clinikally** - India's Telemedicine Platform & Online Pharmacy for Dermatology Care - clinikally.com
+- **Harper** - AI-native commercial insurance brokerage - harperinsure.com
+- **Keeper** - File complex taxes confidently - keepertax.com
+- **Rinsed** - Software to run car washes moving to a monthly subscription model - rinsed.com
+- **SmartAsset** - Marketplace connecting consumers to financial advisors - smartasset.com
+- **Capitol AI** - Capitol is a custom perplexity for every website in the world - capitol.ai
+- **Circle Medical** - Modern primary care via video and in-person - circlemedical.com
+- **Luminai** - Luminai helps automate repetitive manual work away from your mission critical business processes - luminai.com
+- **Ello** - Building the world's first 1:1 AI teacher - ello.com
+- **Mux** - Video infrastructure for developers - mux.com
+- **Zippi** - Payment Platform for LatAm Micro and Small Businesses - zippi.com.br
+- **MedMe Health** - Software for pharmacies to move beyond dispensing - medmehealth.com
+- **EquipmentShare** - Cloud solutions for the construction industry - equipmentshare.com
